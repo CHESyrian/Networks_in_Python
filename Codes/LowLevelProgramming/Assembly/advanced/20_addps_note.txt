@@ -1,0 +1,9 @@
+SIMD examples depend on CPU features and are easiest to call from C with intrinsics
+or a dedicated NASM module linked the same way as intermediate samples.
+
+Suggested exercise (Lesson 20):
+  - Write scalar float sum in C
+  - Write addps loop in NASM for n divisible by 4
+  - Compare results and timing
+
+See EN/assembly-programming-lessons/20-simd-avx.md for the full lesson.
